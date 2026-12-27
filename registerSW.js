@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/bestias-app/sw.js', { scope: '/bestias-app/' })})}
